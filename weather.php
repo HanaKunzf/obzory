@@ -16,6 +16,10 @@ if ($file!=='') {
  if (!preg_match('~^(?:historical_csv/data/(?:daily|phenomena|10min|1hour)/(?:[a-z_]+/)?(?:20[0-9]{2}/)?(?:10m|1h|dly|ph)-0-[0-9]{1,6}-0-[0-9]{3,15}(?:-[a-zA-Z0-9_-]{1,28})?\.csv|(?:now/data|recent/data/(?:daily|phenomena|10min|1hour)(?:/[0-9]{2})?)/(?:10m|1h|dly|ph)-0-[0-9]{1,6}-0-[0-9]{3,15}-[0-9]{6,8}\.json)$~D',$file)) failRequest(400);
  $url=$root.'climate/'.$file;
  $ttl=strpos($file,'historical')===0?86400:300;
+} elseif ($url==='https://produkty.chmi.cz/webkamery/input_data/webcams.json') {
+ $ttl=3600;
+} elseif ($url==='https://produkty.chmi.cz/webkamery/camAge.php') {
+ $ttl=60;
 } elseif ($url!==$cap && $url!==$metar) {
  if (strpos($url,$root)!==0) failRequest(400);
  $path=substr($url,strlen($root));

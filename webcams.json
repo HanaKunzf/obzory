@@ -1,0 +1,893 @@
+[
+  {
+    "file": "cheb",
+    "name": "Cheb",
+    "lat": 50.068486,
+    "lon": 12.391209,
+    "vyska": 483,
+    "smer": "SV",
+    "kraj": "K"
+  },
+  {
+    "file": "dylen",
+    "name": "Dyleň",
+    "lat": 49.967778,
+    "lon": 12.502778,
+    "vyska": 940,
+    "smer": "Z-SZ",
+    "kraj": "K"
+  },
+  {
+    "file": "sindelova",
+    "name": "Šindelová",
+    "lat": 50.317432,
+    "lon": 12.597248,
+    "vyska": 587,
+    "smer": "Z",
+    "kraj": "K"
+  },
+  {
+    "file": "primda",
+    "name": "Přimda",
+    "lat": 49.669646,
+    "lon": 12.678119,
+    "vyska": 750,
+    "smer": "V",
+    "kraj": "P"
+  },
+  {
+    "file": "lkkv",
+    "name": "Karlovy Vary",
+    "lat": 50.201621,
+    "lon": 12.911543,
+    "vyska": 620,
+    "smer": "V-JV",
+    "kraj": "K"
+  },
+  {
+    "file": "lkkv2",
+    "name": "Karlovy Vary",
+    "lat": 50.201621,
+    "lon": 12.911543,
+    "vyska": 620,
+    "smer": "JZ",
+    "kraj": "K"
+  },
+  {
+    "file": "lkkv3",
+    "name": "Karlovy Vary",
+    "lat": 50.201621,
+    "lon": 12.911543,
+    "vyska": 620,
+    "smer": "JV",
+    "kraj": "K"
+  },
+  {
+    "file": "krasne_udoli",
+    "name": "Krásné Údolí",
+    "lat": 50.070978,
+    "lon": 12.921504,
+    "vyska": 644,
+    "smer": "SV",
+    "kraj": "K"
+  },
+  {
+    "file": "klinovec",
+    "name": "Klínovec",
+    "lat": 50.394859,
+    "lon": 12.96788,
+    "vyska": 1235,
+    "smer": "Z-JZ",
+    "kraj": "K"
+  },
+  {
+    "file": "kdyne",
+    "name": "Kdyně-Koráb",
+    "lat": 49.395583,
+    "lon": 13.075214,
+    "vyska": 773,
+    "smer": "Z",
+    "kraj": "P"
+  },
+  {
+    "file": "medenec",
+    "name": "Měděnec",
+    "lat": 50.429308,
+    "lon": 13.131961,
+    "vyska": 828,
+    "smer": "V",
+    "kraj": "U"
+  },
+  {
+    "file": "hojsova_straz",
+    "name": "Hojsova Stráž",
+    "lat": 49.212714,
+    "lon": 13.195796,
+    "vyska": 867,
+    "smer": "S",
+    "kraj": "P"
+  },
+  {
+    "file": "klatovy",
+    "name": "Klatovy",
+    "lat": 49.390937,
+    "lon": 13.301667,
+    "vyska": 425,
+    "smer": "J",
+    "kraj": "P"
+  },
+  {
+    "file": "tusimice",
+    "name": "Tušimice",
+    "lat": 50.376679,
+    "lon": 13.328449,
+    "vyska": 322,
+    "smer": "S",
+    "kraj": "U"
+  },
+  {
+    "file": "plzen2",
+    "name": "Plzeň-Mikulka",
+    "lat": 49.764936,
+    "lon": 13.378557,
+    "vyska": 360,
+    "smer": "JZ",
+    "kraj": "P"
+  },
+  {
+    "file": "plzen",
+    "name": "Plzeň-Mikulka",
+    "lat": 49.764936,
+    "lon": 13.378557,
+    "vyska": 360,
+    "smer": "otočný",
+    "kraj": "P"
+  },
+  {
+    "file": "strojetice",
+    "name": "Strojetice",
+    "lat": 50.173804,
+    "lon": 13.476956,
+    "vyska": 371,
+    "smer": "JZ",
+    "kraj": "U"
+  },
+  {
+    "file": "svatobor",
+    "name": "Svatobor",
+    "lat": 49.235445,
+    "lon": 13.487573,
+    "vyska": 900,
+    "smer": "V",
+    "kraj": "P"
+  },
+  {
+    "file": "kralovice",
+    "name": "Kralovice",
+    "lat": 49.981862,
+    "lon": 13.493342,
+    "vyska": 448,
+    "smer": "JZ",
+    "kraj": "P"
+  },
+  {
+    "file": "horska_kvilda",
+    "name": "Horská Kvilda",
+    "lat": 49.0573538,
+    "lon": 13.5585007,
+    "vyska": 1072,
+    "smer": "JV",
+    "kraj": "P"
+  },
+  {
+    "file": "kasperk",
+    "name": "Kašperk",
+    "lat": 49.166126,
+    "lon": 13.564761,
+    "vyska": 914,
+    "smer": "Z",
+    "kraj": "P"
+  },
+  {
+    "file": "vlkonice",
+    "name": "Vlkonice",
+    "lat": 49.302062,
+    "lon": 13.590361,
+    "vyska": 493,
+    "smer": "SZ",
+    "kraj": "P"
+  },
+  {
+    "file": "bucina",
+    "name": "Bučina",
+    "lat": 48.967387,
+    "lon": 13.592512,
+    "vyska": 1172,
+    "smer": "J-JV",
+    "kraj": "C"
+  },
+  {
+    "file": "churanov",
+    "name": "Churáňov",
+    "lat": 49.068229,
+    "lon": 13.614786,
+    "vyska": 1118,
+    "smer": "SV",
+    "kraj": "C"
+  },
+  {
+    "file": "kopisty",
+    "name": "Kopisty",
+    "lat": 50.5446953,
+    "lon": 13.6232907,
+    "vyska": 240,
+    "smer": "V",
+    "kraj": "U"
+  },
+  {
+    "file": "brdy",
+    "name": "Radar Brdy",
+    "lat": 49.6582748,
+    "lon": 13.8177911,
+    "vyska": 912,
+    "smer": "JV",
+    "kraj": "S"
+  },
+  {
+    "file": "kocelovice",
+    "name": "Kocelovice",
+    "lat": 49.467246,
+    "lon": 13.837805,
+    "vyska": 525,
+    "smer": "JZ",
+    "kraj": "C"
+  },
+  {
+    "file": "teplice",
+    "name": "Teplice",
+    "lat": 50.638449,
+    "lon": 13.846685,
+    "vyska": 275,
+    "smer": "Z",
+    "kraj": "U"
+  },
+  {
+    "file": "teplice2",
+    "name": "Teplice",
+    "lat": 50.638449,
+    "lon": 13.846685,
+    "vyska": 275,
+    "smer": "JV",
+    "kraj": "U"
+  },
+  {
+    "file": "smolnice",
+    "name": "Smolnice",
+    "lat": 50.308297,
+    "lon": 13.856132,
+    "vyska": 345,
+    "smer": "S",
+    "kraj": "U"
+  },
+  {
+    "file": "rozmital",
+    "name": "Rožmitál p. Třem.",
+    "lat": 49.603086,
+    "lon": 13.866518,
+    "vyska": 538,
+    "smer": "J",
+    "kraj": "S"
+  },
+  {
+    "file": "volary",
+    "name": "Volary",
+    "lat": 48.901961,
+    "lon": 13.890479,
+    "vyska": 745,
+    "smer": "S",
+    "kraj": "C"
+  },
+  {
+    "file": "milesovka",
+    "name": "Milešovka",
+    "lat": 50.554828,
+    "lon": 13.931245,
+    "vyska": 836,
+    "smer": "J",
+    "kraj": "U"
+  },
+  {
+    "file": "libinprach",
+    "name": "Libín Prachatice",
+    "lat": 48.978782,
+    "lon": 14.011673,
+    "vyska": 1096,
+    "smer": "SZ",
+    "kraj": "C"
+  },
+  {
+    "file": "ustinadlabem",
+    "name": "Ústí nad Labem",
+    "lat": 50.683593,
+    "lon": 14.040583,
+    "vyska": 377,
+    "smer": "J-JZ",
+    "kraj": "U"
+  },
+  {
+    "file": "pribram",
+    "name": "Příbram",
+    "lat": 49.694559,
+    "lon": 14.022207,
+    "vyska": 550,
+    "smer": "JZ",
+    "kraj": "S"
+  },
+  {
+    "file": "doksany",
+    "name": "Doksany",
+    "lat": 50.458904,
+    "lon": 14.170641,
+    "vyska": 158,
+    "smer": "JZ",
+    "kraj": "U"
+  },
+  {
+    "file": "temelin",
+    "name": "Temelín",
+    "lat": 49.197946,
+    "lon": 14.342791,
+    "vyska": 505,
+    "smer": "JV",
+    "kraj": "C"
+  },
+  {
+    "file": "praha_libus",
+    "name": "Praha-Libuš",
+    "lat": 50.00751,
+    "lon": 14.445358,
+    "vyska": 340,
+    "smer": "VSV",
+    "kraj": "A"
+  },
+  {
+    "file": "praha_libus2",
+    "name": "Praha-Libuš",
+    "lat": 50.00751,
+    "lon": 14.445358,
+    "vyska": 340,
+    "smer": "S",
+    "kraj": "A"
+  },
+  {
+    "file": "nadejkov",
+    "name": "Nadějkov",
+    "lat": 49.516356,
+    "lon": 14.466988,
+    "vyska": 610,
+    "smer": "JV",
+    "kraj": "C"
+  },
+  {
+    "file": "ceske_budejovice",
+    "name": "České Budějovice",
+    "lat": 48.952085,
+    "lon": 14.46982,
+    "vyska": 388,
+    "smer": "Z",
+    "kraj": "C"
+  },
+  {
+    "file": "varnsdorf",
+    "name": "Varnsdorf",
+    "lat": 50.905356,
+    "lon": 14.601838,
+    "vyska": 365,
+    "smer": "JV",
+    "kraj": "U"
+  },
+  {
+    "file": "nove_hrady",
+    "name": "Nové Hrady",
+    "lat": 48.79099,
+    "lon": 14.782546,
+    "vyska": 546,
+    "smer": "JZ",
+    "kraj": "C"
+  },
+  {
+    "file": "ondrejov",
+    "name": "Ondřejov",
+    "lat": 49.906378,
+    "lon": 14.784575,
+    "vyska": 485,
+    "smer": "JV",
+    "kraj": "S"
+  },
+  {
+    "file": "mrzky",
+    "name": "Mrzky",
+    "lat": 50.044673,
+    "lon": 14.807328,
+    "vyska": 260,
+    "smer": "J",
+    "kraj": "S"
+  },
+  {
+    "file": "vlasim",
+    "name": "Vlašim",
+    "lat": 49.69187,
+    "lon": 14.894604,
+    "vyska": 415,
+    "smer": "Z",
+    "kraj": "S"
+  },
+  {
+    "file": "lklb",
+    "name": "Liberec",
+    "lat": 50.769763,
+    "lon": 15.024387,
+    "vyska": 405,
+    "smer": "JZ",
+    "kraj": "L"
+  },
+  {
+    "file": "frydlant",
+    "name": "Frýdlant",
+    "lat": 50.917121,
+    "lon": 15.089149,
+    "vyska": 339,
+    "smer": "JZ",
+    "kraj": "L"
+  },
+  {
+    "file": "podebrady",
+    "name": "Poděbrady",
+    "lat": 50.140276,
+    "lon": 15.134198,
+    "vyska": 189,
+    "smer": "SZ",
+    "kraj": "S"
+  },
+  {
+    "file": "turnov",
+    "name": "Turnov",
+    "lat": 50.589218,
+    "lon": 15.154494,
+    "vyska": 252,
+    "smer": "S",
+    "kraj": "L"
+  },
+  {
+    "file": "hejnice",
+    "name": "Hejnice",
+    "lat": 50.88397,
+    "lon": 15.182371,
+    "vyska": 396,
+    "smer": "J",
+    "kraj": "L"
+  },
+  {
+    "file": "jizerka",
+    "name": "Jizerka",
+    "lat": 50.819401,
+    "lon": 15.345957,
+    "vyska": 858,
+    "smer": "V",
+    "kraj": "L"
+  },
+  {
+    "file": "jicin",
+    "name": "Jičín",
+    "lat": 50.439388,
+    "lon": 15.353619,
+    "vyska": 283,
+    "smer": "JZ",
+    "kraj": "H"
+  },
+  {
+    "file": "praded",
+    "name": "Praděd",
+    "lat": 50.08305,
+    "lon": 17.23097,
+    "vyska": 1491,
+    "smer": "JZ",
+    "kraj": "T"
+  },
+  {
+    "file": "kostelni_myslova",
+    "name": "Kostelní Myslová",
+    "lat": 49.159148,
+    "lon": 15.438473,
+    "vyska": 569,
+    "smer": "J",
+    "kraj": "J"
+  },
+  {
+    "file": "labskabouda",
+    "name": "Labská bouda",
+    "lat": 50.7701368,
+    "lon": 15.545991,
+    "vyska": 1320,
+    "smer": "J",
+    "kraj": "H"
+  },
+  {
+    "file": "lucnibouda",
+    "name": "Luční bouda",
+    "lat": 50.734484,
+    "lon": 15.697383,
+    "vyska": 1413,
+    "smer": "V",
+    "kraj": "H"
+  },
+  {
+    "file": "pecpodsnezkou",
+    "name": "Pec pod Sněžkou",
+    "lat": 50.6756769,
+    "lon": 15.7276095,
+    "vyska": 1046,
+    "smer": "S",
+    "kraj": "H"
+  },
+  {
+    "file": "snezka",
+    "name": "Sněžka",
+    "lat": 50.735284,
+    "lon": 15.740332,
+    "vyska": 1603,
+    "smer": "Z",
+    "kraj": "H"
+  },
+  {
+    "file": "sec",
+    "name": "Seč",
+    "lat": 49.844185,
+    "lon": 15.647364,
+    "vyska": 520,
+    "smer": "J",
+    "kraj": "E"
+  },
+  {
+    "file": "pribyslav",
+    "name": "Přibyslav",
+    "lat": 49.582819,
+    "lon": 15.763058,
+    "vyska": 530,
+    "smer": "JZ",
+    "kraj": "J"
+  },
+  {
+    "file": "hradec_kralove",
+    "name": "Hradec Králové",
+    "lat": 50.1761,
+    "lon": 15.8386,
+    "vyska": 278,
+    "smer": "Z-JZ",
+    "kraj": "H"
+  },
+  {
+    "file": "svratouch",
+    "name": "Svratouch",
+    "lat": 49.735228,
+    "lon": 16.034181,
+    "vyska": 737,
+    "smer": "J",
+    "kraj": "E"
+  },
+  {
+    "file": "kucharovice",
+    "name": "Kuchařovice",
+    "lat": 48.881065,
+    "lon": 16.085768,
+    "vyska": 334,
+    "smer": "J",
+    "kraj": "B"
+  },
+  {
+    "file": "dukovany",
+    "name": "Dukovany",
+    "lat": 49.09527,
+    "lon": 16.13487,
+    "vyska": 400,
+    "smer": "JV",
+    "kraj": "J"
+  },
+  {
+    "file": "dyjakovice",
+    "name": "Dyjákovice",
+    "lat": 48.773195,
+    "lon": 16.299159,
+    "vyska": 201,
+    "smer": "S",
+    "kraj": "B"
+  },
+  {
+    "file": "nedvezi",
+    "name": "Nedvězí",
+    "lat": 49.634278,
+    "lon": 16.310001,
+    "vyska": 722,
+    "smer": "J",
+    "kraj": "E"
+  },
+  {
+    "file": "polom",
+    "name": "Polom",
+    "lat": 50.350452,
+    "lon": 16.322946,
+    "vyska": 748,
+    "smer": "Z",
+    "kraj": "H"
+  },
+  {
+    "file": "broumov",
+    "name": "Broumov",
+    "lat": 50.569744,
+    "lon": 16.343426,
+    "vyska": 373,
+    "smer": "SV",
+    "kraj": "H"
+  },
+  {
+    "file": "lkuo",
+    "name": "Ústí nad Orlicí",
+    "lat": 49.97989,
+    "lon": 16.422216,
+    "vyska": 403,
+    "smer": "Z-JZ",
+    "kraj": "E"
+  },
+  {
+    "file": "brno",
+    "name": "Brno",
+    "lat": 49.21636,
+    "lon": 16.567528,
+    "vyska": 240,
+    "smer": "SV",
+    "kraj": "B"
+  },
+  {
+    "file": "skalky",
+    "name": "Radar Skalky",
+    "lat": 49.501088,
+    "lon": 16.788471,
+    "vyska": 767,
+    "smer": "SZ",
+    "kraj": "M"
+  },
+  {
+    "file": "kobyli",
+    "name": "Kobylí",
+    "lat": 48.9394,
+    "lon": 16.8814,
+    "vyska": 172,
+    "smer": "S",
+    "kraj": "B"
+  },
+  {
+    "file": "slamenka",
+    "name": "Slaměnka",
+    "lat": 50.150961,
+    "lon": 16.832475,
+    "vyska": 1100,
+    "smer": "J",
+    "kraj": "E"
+  },
+  {
+    "file": "luka",
+    "name": "Luká",
+    "lat": 49.652491,
+    "lon": 16.953463,
+    "vyska": 510,
+    "smer": "S",
+    "kraj": "M"
+  },
+  {
+    "file": "paprsek",
+    "name": "Paprsek",
+    "lat": 50.209895,
+    "lon": 16.990335,
+    "vyska": 1020,
+    "smer": "J",
+    "kraj": "M"
+  },
+  {
+    "file": "ivanovice",
+    "name": "Ivanovice na Hane",
+    "lat": 49.309134,
+    "lon": 17.089524,
+    "vyska": 240,
+    "smer": "J",
+    "kraj": "B"
+  },
+  {
+    "file": "serak",
+    "name": "Šerák",
+    "lat": 50.187554,
+    "lon": 17.108726,
+    "vyska": 1328,
+    "smer": "V",
+    "kraj": "M"
+  },
+  {
+    "file": "osoblaha",
+    "name": "Osoblaha",
+    "lat": 50.271171,
+    "lon": 17.713373,
+    "vyska": 238,
+    "smer": "JZ",
+    "kraj": "T"
+  },
+  {
+    "file": "olomouc",
+    "name": "Olomouc",
+    "lat": 49.576042,
+    "lon": 17.283265,
+    "vyska": 210,
+    "smer": "J",
+    "kraj": "M"
+  },
+  {
+    "file": "valmez",
+    "name": "Valašské Meziříčí",
+    "lat": 49.4637564,
+    "lon": 17.9736578,
+    "vyska": 335,
+    "smer": "SV",
+    "kraj": "Z"
+  },
+  {
+    "file": "rymarov",
+    "name": "Rýmařov",
+    "lat": 49.931827,
+    "lon": 17.271773,
+    "vyska": 603,
+    "smer": "SZ",
+    "kraj": "T"
+  },
+  {
+    "file": "holesov",
+    "name": "Holešov",
+    "lat": 49.320842,
+    "lon": 17.569928,
+    "vyska": 224,
+    "smer": "Z",
+    "kraj": "Z"
+  },
+  {
+    "file": "vitkov",
+    "name": "Vítkov",
+    "lat": 49.777653,
+    "lon": 17.757458,
+    "vyska": 490,
+    "smer": "J-JZ",
+    "kraj": "T"
+  },
+  {
+    "file": "belotin",
+    "name": "Bělotín",
+    "lat": 49.586952,
+    "lon": 17.802781,
+    "vyska": 298,
+    "smer": "V",
+    "kraj": "M"
+  },
+  {
+    "file": "maruska",
+    "name": "Maruška",
+    "lat": 49.365278,
+    "lon": 17.828611,
+    "vyska": 664,
+    "smer": "V",
+    "kraj": "Z"
+  },
+  {
+    "file": "stitnanadvlari",
+    "name": "Štítná nad Vláří",
+    "lat": 49.072608,
+    "lon": 17.970332,
+    "vyska": 325,
+    "smer": "JV",
+    "kraj": "Z"
+  },
+  {
+    "file": "vsetin",
+    "name": "Vsetín",
+    "lat": 49.344203,
+    "lon": 17.996175,
+    "vyska": 347,
+    "smer": "JV",
+    "kraj": "Z"
+  },
+  {
+    "file": "ostrava_poruba",
+    "name": "Ostrava-Poruba",
+    "lat": 49.825647,
+    "lon": 18.159551,
+    "vyska": 252,
+    "smer": "JV",
+    "kraj": "T"
+  },
+  {
+    "file": "lkmt",
+    "name": "Ostrava-Mošnov",
+    "lat": 49.692349,
+    "lon": 18.113906,
+    "vyska": 273,
+    "smer": "S",
+    "kraj": "T"
+  },
+  {
+    "file": "lkmt2",
+    "name": "Ostrava-Mošnov",
+    "lat": 49.692349,
+    "lon": 18.113906,
+    "vyska": 273,
+    "smer": "JJV",
+    "kraj": "T"
+  },
+  {
+    "file": "hornibecva",
+    "name": "Horní Bečva",
+    "lat": 49.4146574,
+    "lon": 18.323062,
+    "vyska": 618,
+    "smer": "SSZ",
+    "kraj": "Z"
+  },
+  {
+    "file": "velkechvojno",
+    "name": "Velké Chvojno",
+    "lat": 50.7264267,
+    "lon": 14.0274602,
+    "vyska": 402,
+    "smer": "S",
+    "kraj": "U"
+  },
+  {
+    "file": "kosetice",
+    "name": "Košetice",
+    "lat": 49.573636,
+    "lon": 15.080386,
+    "vyska": 534,
+    "smer": "S",
+    "kraj": "J"
+  },
+  {
+    "file": "lysa_hora1",
+    "name": "Lysá hora",
+    "lat": 49.546194,
+    "lon": 18.447568,
+    "vyska": 1324,
+    "smer": "SZ",
+    "kraj": "T"
+  },
+  {
+    "file": "lysa_hora2",
+    "name": "Lysá hora",
+    "lat": 49.546194,
+    "lon": 18.447568,
+    "vyska": 1324,
+    "smer": "JV",
+    "kraj": "T"
+  },
+  {
+    "file": "lysa_hora3",
+    "name": "Lysá hora",
+    "lat": 49.546194,
+    "lon": 18.447568,
+    "vyska": 1324,
+    "smer": "JZ",
+    "kraj": "T"
+  },
+  {
+    "file": "javorovy",
+    "name": "Javorový vrch",
+    "lat": 49.628226,
+    "lon": 18.627189,
+    "vyska": 940,
+    "smer": "S",
+    "kraj": "T"
+  }
+]
