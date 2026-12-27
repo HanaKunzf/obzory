@@ -12,6 +12,8 @@ $url = $_GET['url'] ?? '';
 $file = $_GET['file'] ?? '';
 if (!is_string($url) || !is_string($file) || strlen($url.$file)>320) failRequest(400);
 $ttl=120;
+$stationMap=false;
+$newSnow=false;
 if ($file!=='') {
  if (!preg_match('~^(?:historical_csv/data/(?:daily|phenomena|10min|1hour)/(?:[a-z_]+/)?(?:20[0-9]{2}/)?(?:10m|1h|dly|ph)-0-[0-9]{1,6}-0-[0-9]{3,15}(?:-[a-zA-Z0-9_-]{1,28})?\.csv|(?:now/data|recent/data/(?:daily|phenomena|10min|1hour)(?:/[0-9]{2})?)/(?:10m|1h|dly|ph)-0-[0-9]{1,6}-0-[0-9]{3,15}-[0-9]{6,8}\.json)$~D',$file)) failRequest(400);
  $url=$root.'climate/'.$file;
@@ -20,6 +22,13 @@ if ($file!=='') {
  $ttl=3600;
 } elseif ($url==='https://produkty.chmi.cz/webkamery/camAge.php') {
  $ttl=60;
+} elseif (preg_match('~^https://data-provider\.chmi\.cz/api/data/map/klima/(?:(?:maxmin/(?:TMA|TMI|Fmax)|dly/(?:SRA|SCEdif))/20[0-9]{6}0000|10m/SSV10M/20[0-9]{6}(?:[01][0-9]|2[0-3])[0-5]0)$~D',$url)) {
+ $stationMap=true;
+ $ttl=str_contains($url,'/dly/')?1800:300;
+} elseif (preg_match('~^https://opendata\.chmi\.cz/meteorology/climate/recent/data/daily/(?:[01][0-9]/)?dly-0-(?:20000-0-(?:11787|11457|11643|11669|11683|11464|11423|11766)|203-0-(?:11735|11420|11602|11733))-20[0-9]{2}(?:0[1-9]|1[0-2])\.json$~D',$url)) {
+ // Selected daily series for new snow. Keep the existing file= history requests separate.
+ $newSnow=true;
+ $ttl=3600;
 } elseif ($url!==$cap && $url!==$metar) {
  if (strpos($url,$root)!==0) failRequest(400);
  $path=substr($url,strlen($root));
@@ -50,8 +59,19 @@ curl_setopt_array($ch,[CURLOPT_FOLLOWLOCATION=>false,CURLOPT_CONNECTTIMEOUT=>6,C
  CURLOPT_WRITEFUNCTION=>static function($ch,$bytes)use($tmp,$max){return ftell($tmp)+strlen($bytes)>$max?0:fwrite($tmp,$bytes); }]);
 $ok=curl_exec($ch);
 $status=curl_getinfo($ch,CURLINFO_RESPONSE_CODE);
+if ($stationMap && $ok && $status===204) { header('Cache-Control: public, max-age=120'); http_response_code(204); exit; }
 if (!$ok || $status!==200 || !ftell($tmp)) failRequest($status===404?404:502);
 rewind($tmp);
+if ($newSnow) {
+ $values=json_decode(stream_get_contents($tmp),true)['data']['data']['values']??null;
+ if (!is_array($values)) failRequest(502);
+ $rows=array_values(array_filter($values,static fn($r)=>is_array($r)&&($r[1]??'')==='SNO'));
+ $payload=json_encode(['data'=>['data'=>['values'=>$rows]]]);
+ if ($payload===false || !ftruncate($tmp,0)) failRequest(502);
+ rewind($tmp);
+ if (fwrite($tmp,$payload)!==strlen($payload)) failRequest(502);
+ rewind($tmp);
+}
 if ($useCache) {
  $path=@tempnam($folder,'wx');
  if ($path!==false) {

@@ -65,6 +65,7 @@ lucide-react/dist/esm/context.mjs:
 lucide-react/dist/esm/Icon.mjs:
 lucide-react/dist/esm/createLucideIcon.mjs:
 lucide-react/dist/esm/icons/activity.mjs:
+lucide-react/dist/esm/icons/arrow-right.mjs:
 lucide-react/dist/esm/icons/bell.mjs:
 lucide-react/dist/esm/icons/calendar-days.mjs:
 lucide-react/dist/esm/icons/camera.mjs:
@@ -72,6 +73,7 @@ lucide-react/dist/esm/icons/chevron-down.mjs:
 lucide-react/dist/esm/icons/chevron-left.mjs:
 lucide-react/dist/esm/icons/chevron-right.mjs:
 lucide-react/dist/esm/icons/clock.mjs:
+lucide-react/dist/esm/icons/cloud-moon.mjs:
 lucide-react/dist/esm/icons/cloud-rain.mjs:
 lucide-react/dist/esm/icons/cloud-sun.mjs:
 lucide-react/dist/esm/icons/cloud.mjs:
@@ -95,8 +97,10 @@ lucide-react/dist/esm/icons/plus.mjs:
 lucide-react/dist/esm/icons/radar.mjs:
 lucide-react/dist/esm/icons/radio-tower.mjs:
 lucide-react/dist/esm/icons/refresh-cw.mjs:
+lucide-react/dist/esm/icons/rotate-cw.mjs:
 lucide-react/dist/esm/icons/search.mjs:
 lucide-react/dist/esm/icons/settings-2.mjs:
+lucide-react/dist/esm/icons/shuffle.mjs:
 lucide-react/dist/esm/icons/sliders-horizontal.mjs:
 lucide-react/dist/esm/icons/snowflake.mjs:
 lucide-react/dist/esm/icons/sprout.mjs:
@@ -104,9 +108,12 @@ lucide-react/dist/esm/icons/star.mjs:
 lucide-react/dist/esm/icons/sun.mjs:
 lucide-react/dist/esm/icons/sunrise.mjs:
 lucide-react/dist/esm/icons/sunset.mjs:
+lucide-react/dist/esm/icons/thermometer-snowflake.mjs:
+lucide-react/dist/esm/icons/thermometer-sun.mjs:
 lucide-react/dist/esm/icons/thermometer.mjs:
 lucide-react/dist/esm/icons/trending-down.mjs:
 lucide-react/dist/esm/icons/trending-up.mjs:
+lucide-react/dist/esm/icons/trophy.mjs:
 lucide-react/dist/esm/icons/wind.mjs:
 lucide-react/dist/esm/icons/x.mjs:
 lucide-react/dist/esm/icons/zoom-in.mjs:
