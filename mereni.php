@@ -7,7 +7,7 @@ ini_set('display_errors', '0');
 date_default_timezone_set('Europe/Prague');
 
 const MERENI_AKCE = [
-    'obzory' => ['tyden', 'vylet', 'radar', 'kamery', 'meteodata', 'nej', 'vyska'],
+    'obzory' => ['tyden', 'vylet', 'radar', 'kamery', 'meteodata', 'nej', 'vyska', 'puda'],
     'dostihy' => ['vstup', 'zavod-sim', 'zavod-live', 'dojezd', 'mapa'],
 ];
 const MERENI_ZAMEK = "<?php http_response_code(404); exit; ?>\n";
