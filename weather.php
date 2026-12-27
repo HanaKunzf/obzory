@@ -29,6 +29,8 @@ if ($file!=='') {
  // Selected daily series for new snow. Keep the existing file= history requests separate.
  $newSnow=true;
  $ttl=3600;
+} elseif (preg_match('~^https://swim\.chmi\.cz/api\.php\?action=get&format=txt&file=(?:LK(?:BC|CR|CS|CV|KB|KU|KV|LN|MT|NA|PD|PJ|PR|TB|TH)_METAR|LK(?:CS|KV|MT|PR|TB)_TAF|LKAA_SIGMET|FRCZ40_LKPW|FRCZ60_LKPW)\.txt$~D',$url)) {
+ $ttl=120;
 } elseif ($url!==$cap && $url!==$metar) {
  if (strpos($url,$root)!==0) failRequest(400);
  $path=substr($url,strlen($root));
@@ -49,7 +51,7 @@ $folder=sys_get_temp_dir().'/obzory-'.substr(hash('sha256',__DIR__),0,24);
 $useCache=($file==='' && (is_dir($folder)||@mkdir($folder,0700)) && is_writable($folder));
 $cache=$folder.'/'.hash('sha256',$url);
 if ($useCache && is_file($cache) && ($age=time()-filemtime($cache))<$ttl) {
- header('Cache-Control: public, max-age='.max(0,$ttl-$age));readfile($cache);exit;
+ header('X-Obzory-Loaded: '.filemtime($cache));header('Cache-Control: public, max-age='.max(0,$ttl-$age));readfile($cache);exit;
 }
 $tmp=fopen('php://temp/maxmemory:2097152','w+b');
 $max=$file!==''?48*1024*1024:8*1024*1024;
@@ -81,5 +83,7 @@ if ($useCache) {
  }
  if (random_int(1,30)===1) foreach (glob($folder.'/*')?:[] as $old) if (is_file($old)&&filemtime($old)<time()-7200) @unlink($old);
 }
+// Time of the real download from the source. A cached reply keeps the original one.
+header('X-Obzory-Loaded: '.time());
 header('Cache-Control: public, max-age='.$ttl);
 fpassthru($tmp);
