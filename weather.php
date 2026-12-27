@@ -20,6 +20,8 @@ if ($file!=='') {
  $ttl=strpos($file,'historical')===0?86400:300;
 } elseif ($url==='https://produkty.chmi.cz/webkamery/input_data/webcams.json') {
  $ttl=3600;
+} elseif ($url==='https://data-provider.chmi.cz/api/data/rizika/houby') {
+ $ttl=1800;
 } elseif ($url==='https://produkty.chmi.cz/webkamery/camAge.php') {
  $ttl=60;
 } elseif (preg_match('~^https://data-provider\.chmi\.cz/api/data/map/klima/(?:(?:maxmin/(?:TMA|TMI|Fmax)|dly/(?:SRA|SCEdif))/20[0-9]{6}0000|10m/SSV10M/20[0-9]{6}(?:[01][0-9]|2[0-3])[0-5]0)$~D',$url)) {

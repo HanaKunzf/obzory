@@ -12,7 +12,7 @@ const NAZVY = [
     'obzory' => 'Obzory', 'dostihy' => 'Tramvajové dostihy',
     'primo' => 'Přímo nebo neznámý', 'facebook' => 'Facebook', 'instagram' => 'Instagram', 'google' => 'Google', 'seznam' => 'Seznam', 'widget' => 'Widget v iPhonu', 'plocha' => 'Ikona na ploše',
     'mobil' => 'Mobil', 'pocitac' => 'Počítač', 'tablet' => 'Tablet',
-    'tyden' => '7 dní', 'vylet' => 'Na výlet', 'radar' => 'Radar', 'kamery' => 'Kamery', 'meteodata' => 'Meteodata', 'nej' => 'Nej v Česku', 'vyska' => 'Ve výšce', 'puda' => 'Půda a sucho',
+    'tyden' => '7 dní', 'vylet' => 'Na výlet', 'radar' => 'Radar', 'kamery' => 'Kamery', 'meteodata' => 'Meteodata', 'nej' => 'Nej v Česku', 'vyska' => 'Ve výšce', 'puda' => 'Půda a sucho', 'houby' => 'Houby',
     'vstup' => 'Vstup z úvodní obrazovky', 'zavod-sim' => 'Spustili simulovaný závod', 'zavod-live' => 'Spustili živý závod', 'dojezd' => 'Dokoukali závod do cíle', 'mapa' => 'Živá mapa MHD',
 ];
 function h(string $s): string { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
